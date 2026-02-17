@@ -1,0 +1,8 @@
+{
+  "name": "Reinicio Cero Azúcar 1000 - Sales Page",
+  "description": "A high-converting digital product sales page for a 1000-recipe sugar-free and keto program, featuring responsive design and interactive elements.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
